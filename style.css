@@ -207,31 +207,3 @@ footer {
         padding: 50px 6%;
     }
 }
-
-/* SAMM FUTURISTIC METAVERSE BACKGROUND */
-body {
-    background:
-        radial-gradient(ellipse at 15% 20%, rgba(92, 45, 180, 0.32), transparent 45%),
-        radial-gradient(ellipse at 85% 30%, rgba(0, 160, 255, 0.22), transparent 42%),
-        radial-gradient(ellipse at 50% 100%, rgba(95, 25, 160, 0.25), transparent 50%),
-        linear-gradient(135deg, #050510, #0b1025 55%, #08051a) !important;
-    background-attachment: fixed;
-}
-
-
-/* PREMIUM SAMM METAVERSE HERO BACKGROUND */
-.hero {
-    background:
-        radial-gradient(circle at 20% 30%, rgba(145, 50, 255, 0.45), transparent 40%),
-        radial-gradient(circle at 80% 60%, rgba(0, 210, 255, 0.35), transparent 40%),
-        linear-gradient(135deg, #050510, #17103b, #071b35) !important;
-    background-size: 200% 200%;
-    animation: sammGlow 12s ease infinite;
-}
-
-@keyframes sammGlow {
-    0% { background-position: 0% 50%; }
-    50% { background-position: 100% 50%; }
-    100% { background-position: 0% 50%; }
-}
-
