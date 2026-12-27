@@ -1,69 +1,45 @@
+const menuToggle = document.getElementById("menuToggle");
+const navigation = document.getElementById("navigation");
 
-// SAMM Metaverse Website JavaScript
-
-// Show welcome message
-window.addEventListener("load", function () {
-    console.log("Welcome to SAMM Metaverse!");
+menuToggle.addEventListener("click", () => {
+  const isOpen = navigation.classList.toggle("open");
+  menuToggle.setAttribute("aria-expanded", String(isOpen));
 });
 
-// Smooth navigation
-document.querySelectorAll('nav a').forEach(function (link) {
-    link.addEventListener("click", function (event) {
-        const target = document.querySelector(this.getAttribute("href"));
-
-        if (target) {
-            event.preventDefault();
-            target.scrollIntoView({
-                behavior: "smooth"
-            });
-        }
-    });
+navigation.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", () => {
+    navigation.classList.remove("open");
+    menuToggle.setAttribute("aria-expanded", "false");
+  });
 });
 
-// Experience card interaction
-document.querySelectorAll(".card").forEach(function (card) {
-    card.addEventListener("click", function () {
-        const title = this.querySelector("h3");
+document.getElementById("year").textContent = new Date().getFullYear();
 
-        if (title) {
-            alert("Welcome to " + title.textContent + "!");
-        }
-    });
-});
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("visible");
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
 
-// Contact form
-const contactForm = document.querySelector("form");
+document.querySelectorAll(".reveal").forEach(item => observer.observe(item));
 
-if (contactForm) {
-    contactForm.addEventListener("submit", function (event) {
-        event.preventDefault();
+document.getElementById("contactForm").addEventListener("submit", event => {
+  event.preventDefault();
 
-        const name = document.querySelector('input[type="text"]').value;
-        const email = document.querySelector('input[type="email"]').value;
-        const message = document.querySelector("textarea").value;
+  const name = document.getElementById("name").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const message = document.getElementById("message").value.trim();
 
-        if (!name || !email || !message) {
-            alert("Please fill in all fields.");
-            return;
-        }
+  // Replace this placeholder with the company's verified email address.
+  const companyEmail = "YOUR_OFFICIAL_EMAIL@example.com";
 
-        const subject = encodeURIComponent("SAMM Metaverse Website Enquiry");
-        const body = encodeURIComponent(
-            "Name: " + name +
-            "\nEmail: " + email +
-            "\nMessage: " + message
-        );
+  const subject = encodeURIComponent("Website enquiry from " + name);
+  const body = encodeURIComponent(
+    "Name: " + name + "\nEmail: " + email + "\n\nMessage:\n" + message
+  );
 
-        window.location.href =
-            "mailto:contact@samm.org.in?subject=" +
-            subject + "&body=" + body;
-
-        alert("Your email application will open to send your message.");
-        contactForm.reset();
-    });
-}
-
-// Back to top button support
-window.addEventListener("scroll", function () {
-    console.log("SAMM Metaverse website is active.");
+  window.location.href = `mailto:${companyEmail}?subject=${subject}&body=${body}`;
 });
