@@ -1,81 +1,137 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SAMM Metaverse | Future Starts Here</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080817">
+  <meta name="description" content="Discover SAMM Metaverse and explore the possibilities of immersive digital experiences.">
+  <title>SAMM Metaverse | Beyond Digital</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
 
-    <header>
-        <div class="logo">SAMM <span>METAVERSE</span></div>
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#services">Services</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
+  <header class="header">
+    <a class="brand" href="#home">SAMM<span>.</span><small>METAVERSE</small></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#vision">Vision</a>
+      <a class="nav-contact" href="#contact">Contact Us ↗</a>
+    </nav>
+  </header>
 
+  <main>
     <section class="hero" id="home">
-        <h1>Welcome to <span>SAMM Metaverse</span></h1>
-        <p>Explore a new digital world through immersive experiences,
-        creative technology and virtual innovation.</p>
-        <a href="#about" class="btn">Explore More</a>
-    </section>
-
-    <section id="about">
-        <h2>About SAMM Metaverse</h2>
-        <p class="about-text">
-            SAMM Metaverse is a futuristic website concept showcasing
-            digital experiences, virtual environments and innovative
-            technology. Discover new possibilities in the digital world.
-        </p>
-    </section>
-
-    <section id="services">
-        <h2>Our Services</h2>
-
-        <div class="cards">
-            <div class="card">
-                <h3>Virtual Reality</h3>
-                <p>Explore immersive virtual environments.</p>
-            </div>
-
-            <div class="card">
-                <h3>3D Experiences</h3>
-                <p>Discover interactive digital experiences.</p>
-            </div>
-
-            <div class="card">
-                <h3>Digital Innovation</h3>
-                <p>Experience creative technology solutions.</p>
-            </div>
-
-            <div class="card">
-                <h3>Metaverse World</h3>
-                <p>Discover new possibilities in virtual spaces.</p>
-            </div>
+      <div class="hero-content reveal">
+        <div class="eyebrow"><span class="pulse"></span> THE NEXT DIGITAL FRONTIER</div>
+        <h1>Step Beyond<br>the <span>Ordinary.</span></h1>
+        <p>Discover a new dimension of digital possibilities with SAMM Metaverse. Explore immersive experiences, creative technology and a world of innovation.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#services">Explore Our World ↗</a>
+          <a class="button secondary" href="#about">Discover SAMM</a>
         </div>
+        <div class="hero-meta">
+          <div><strong>01</strong><span>Imagine</span></div>
+          <div><strong>02</strong><span>Innovate</span></div>
+          <div><strong>03</strong><span>Experience</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Abstract futuristic digital portal">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="portal"><div class="portal-core"></div></div>
+        <div class="floating-tag tag-top">DIGITAL · FUTURE</div>
+        <div class="floating-tag tag-bottom">ENTER THE EXPERIENCE ↗</div>
+      </div>
+      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE ↓</a>
     </section>
 
-    <section id="contact">
-        <h2>Contact Us</h2>
+    <section class="intro section reveal" id="about">
+      <div class="section-label">01 / ABOUT US</div>
+      <div class="intro-grid">
+        <h2>A new way to<br>think about <span>digital.</span></h2>
+        <div>
+          <p class="large-copy">Welcome to SAMM Metaverse.</p>
+          <p class="muted">We present a vision of connected digital experiences, immersive virtual environments and emerging technology. Our goal is to explore creative possibilities and bring fresh ideas into the digital world.</p>
+          <a class="text-link" href="#vision">Discover our vision ↗</a>
+        </div>
+      </div>
+    </section>
 
-        <form id="contactForm">
-            <input type="text" id="name" placeholder="Your Name" required>
-            <input type="email" id="email" placeholder="Your Email" required>
-            <textarea id="message" placeholder="Your Message" required></textarea>
-            <button type="submit">Send Message</button>
+    <section class="services section" id="services">
+      <div class="section-label reveal">02 / WHAT WE EXPLORE</div>
+      <div class="section-heading reveal">
+        <h2>Possibilities without<br><span>boundaries.</span></h2>
+        <p>Explore the ideas and technologies shaping tomorrow's digital experiences.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card reveal">
+          <div class="card-icon">◈</div><span class="card-number">01</span>
+          <h3>Virtual Reality</h3>
+          <p>Explore immersive virtual environments and new ways to experience digital spaces.</p>
+          <span class="card-arrow">↗</span>
+        </article>
+        <article class="service-card reveal">
+          <div class="card-icon">◇</div><span class="card-number">02</span>
+          <h3>3D Experiences</h3>
+          <p>Discover three-dimensional concepts that bring digital ideas to life.</p>
+          <span class="card-arrow">↗</span>
+        </article>
+        <article class="service-card reveal">
+          <div class="card-icon">✳</div><span class="card-number">03</span>
+          <h3>Digital Innovation</h3>
+          <p>Explore creative approaches to emerging technologies and digital transformation.</p>
+          <span class="card-arrow">↗</span>
+        </article>
+        <article class="service-card reveal">
+          <div class="card-icon">◎</div><span class="card-number">04</span>
+          <h3>Metaverse World</h3>
+          <p>Imagine connected virtual spaces and new possibilities for digital interaction.</p>
+          <span class="card-arrow">↗</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="vision section reveal" id="vision">
+      <div class="vision-glow"></div>
+      <div class="section-label">03 / OUR VISION</div>
+      <p class="vision-kicker">THE FUTURE IS AN OPEN POSSIBILITY</p>
+      <h2>Imagine more.<br><span>Experience beyond.</span></h2>
+      <p class="vision-copy">Technology keeps moving forward. We believe curiosity, creativity and innovation can help shape what comes next.</p>
+      <a class="button primary" href="#contact">Start a Conversation ↗</a>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="section-label reveal">04 / GET IN TOUCH</div>
+      <div class="contact-grid">
+        <div class="reveal">
+          <h2>Let's create<br>what's <span>next.</span></h2>
+          <p class="muted">Have a question or an idea? Send us a message and start a conversation with SAMM Metaverse.</p>
+          <p class="contact-note">We look forward to hearing from you.</p>
+        </div>
+        <form id="contactForm" class="contact-form reveal">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" placeholder="Enter your name" required>
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+          <label for="message">Your message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us about your idea..." required></textarea>
+          <button class="button primary" type="submit">Prepare Message ↗</button>
+          <p class="form-note">Your email app will open with your message ready to send.</p>
         </form>
+      </div>
     </section>
+  </main>
 
-    <footer>
-        <p>Â© 2026 SAMM Metaverse. Website Demo.</p>
-    </footer>
-
-    <script src="script.js"></script>
+  <footer class="footer">
+    <a class="brand" href="#home">SAMM<span>.</span><small>METAVERSE</small></a>
+    <p>Exploring possibilities beyond the digital horizon.</p>
+    <span>© <span id="year"></span> SAMM Metaverse. All rights reserved.</span>
+  </footer>
+  <script src="script.js"></script>
 </body>
 </html>
