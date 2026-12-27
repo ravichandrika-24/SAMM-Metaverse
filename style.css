@@ -218,3 +218,20 @@ body {
     background-attachment: fixed;
 }
 
+
+/* PREMIUM SAMM METAVERSE HERO BACKGROUND */
+.hero {
+    background:
+        radial-gradient(circle at 20% 30%, rgba(145, 50, 255, 0.45), transparent 40%),
+        radial-gradient(circle at 80% 60%, rgba(0, 210, 255, 0.35), transparent 40%),
+        linear-gradient(135deg, #050510, #17103b, #071b35) !important;
+    background-size: 200% 200%;
+    animation: sammGlow 12s ease infinite;
+}
+
+@keyframes sammGlow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
