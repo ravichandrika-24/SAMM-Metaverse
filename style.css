@@ -207,3 +207,14 @@ footer {
         padding: 50px 6%;
     }
 }
+
+/* SAMM FUTURISTIC METAVERSE BACKGROUND */
+body {
+    background:
+        radial-gradient(ellipse at 15% 20%, rgba(92, 45, 180, 0.32), transparent 45%),
+        radial-gradient(ellipse at 85% 30%, rgba(0, 160, 255, 0.22), transparent 42%),
+        radial-gradient(ellipse at 50% 100%, rgba(95, 25, 160, 0.25), transparent 50%),
+        linear-gradient(135deg, #050510, #0b1025 55%, #08051a) !important;
+    background-attachment: fixed;
+}
+
